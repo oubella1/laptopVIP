@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaptopLab | Premium Laptop Store & Catalog</title>
+    <meta name="description" content="Explore LaptopLab's curated collection of premium gaming and professional laptops. High performance, direct WhatsApp ordering, and fast delivery in Morocco.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            base: '#020617',
+                            surface: '#0f172a',
+                            border: '#1e293b',
+                            accent: '#10b981',
+                            accentHover: '#059669',
+                            glow: '#6366f1',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .hero-glow {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-brand-base text-slate-100 min-h-screen font-sans selection:bg-brand-accent selection:text-brand-base">
+
+    <header class="sticky top-0 z-50 glass-panel border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent to-indigo-500 flex items-center justify-center shadow-lg shadow-emerald-500/10 group-hover:scale-105 transition-transform duration-300">
+                    <i class="bi bi-laptop text-brand-base text-xl font-bold"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-100 to-emerald-400 bg-clip-text text-transparent">LaptopLab</span>
+                    <span class="block text-[10px] text-slate-400 font-semibold tracking-widest uppercase">Premium Store</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#" class="hover:text-brand-accent transition-colors duration-200">Home</a>
+                <a href="#catalog" class="hover:text-brand-accent transition-colors duration-200">Laptops</a>
+                <a href="#contact" class="hover:text-brand-accent transition-colors duration-200">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <div class="relative hidden sm:block">
+                    <input type="text" id="navbar-search" placeholder="Search laptops..." 
+                           class="w-48 lg:w-64 bg-slate-900/90 border border-slate-800 rounded-xl py-2 pl-10 pr-4 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all duration-300">
+                    <i class="bi bi-search absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm"></i>
+                </div>
+                
+                <a href="#catalog" class="bg-gradient-to-r from-brand-accent to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-brand-base font-bold text-xs px-5 py-2.5 rounded-xl flex items-center gap-1.5 shadow-lg shadow-emerald-500/10 hover:shadow-emerald-500/25 transition-all duration-300">
+                    <i class="bi bi-bag"></i> Shop Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative overflow-hidden pt-8 pb-16 md:py-24 bg-gradient-to-b from-slate-950 via-brand-base to-brand-base">
+        <div class="hero-glow top-10 left-10"></div>
+        <div class="hero-glow bottom-10 right-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/80 border border-slate-800 text-xs font-semibold text-brand-accent">
+                        <span class="w-1.5 h-1.5 rounded-full bg-brand-accent animate-ping"></span>
+                        Exclusive Eid Deals & New Arrivals
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Unleash Extreme <br class="hidden sm:inline">
+                        <span class="bg-gradient-to-r from-brand-accent via-emerald-400 to-indigo-400 bg-clip-text text-transparent">Laptop Performance</span>
+                    </h1>
+                    
+                    <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-medium">
+                        Welcome to LaptopLab. We curate high-performance gaming setups and premium developer machines. Coded for maximum efficiency, backed by verified quality and warranty.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#catalog" class="w-full sm:w-auto bg-gradient-to-r from-brand-accent to-emerald-500 text-brand-base font-extrabold text-sm px-8 py-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/10 hover:shadow-emerald-500/20 hover:-translate-y-0.5 transition-all duration-300">
+                            Browse Collection <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="w-full sm:w-auto bg-slate-900/85 hover:bg-slate-850 border border-slate-800 text-slate-200 font-bold text-sm px-8 py-4 rounded-xl flex items-center justify-center gap-2 hover:-translate-y-0.5 transition-all duration-300">
+                            <i class="bi bi-chat-dots"></i> Talk to Expert
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-6 pt-8 max-w-md mx-auto lg:mx-0 border-t border-slate-900">
+                        <div>
+                            <span class="block text-2xl font-extrabold text-white">100%</span>
+                            <span class="text-xs text-slate-500 font-medium">Genuine Products</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl font-extrabold text-white">24h</span>
+                            <span class="text-xs text-slate-500 font-medium">Delivery Morocco</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl font-extrabold text-white">12m</span>
+                            <span class="text-xs text-slate-500 font-medium">Store Warranty</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-[420px] aspect-square rounded-3xl bg-gradient-to-br from-indigo-950/40 to-slate-900/60 p-4 border border-slate-800/60 shadow-2xl flex items-center justify-center overflow-hidden group">
+                        <div class="absolute inset-0 bg-radial-gradient from-indigo-500/10 to-transparent opacity-50 group-hover:scale-105 transition-transform duration-700"></div>
+                        
+                        <div class="absolute top-8 left-8 glass-panel px-3.5 py-2 rounded-xl text-xs font-bold text-emerald-400 flex items-center gap-1.5 shadow-lg animate-bounce" style="animation-duration: 4s;">
+                            <i class="bi bi-cpu-fill"></i> Core i9 Gen 14
+                        </div>
+                        <div class="absolute bottom-10 right-6 glass-panel px-3.5 py-2 rounded-xl text-xs font-bold text-indigo-300 flex items-center gap-1.5 shadow-lg animate-bounce" style="animation-duration: 5s;">
+                            <i class="bi bi-gpu-card"></i> RTX 4080 GPU
+                        </div>
+
+                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=600&q=80" 
+                             alt="Featured Gaming Laptop" 
+                             class="w-5/6 h-5/6 object-contain drop-shadow-[0_15px_30px_rgba(16,185,129,0.15)] group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 pb-6 border-b border-slate-900">
+            <div>
+                <span class="text-xs font-extrabold text-brand-accent tracking-widest uppercase block mb-2">Curated Catalog</span>
+                <h2 class="text-3xl font-extrabold text-white">Our Laptop Collection</h2>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto">
+                <div class="relative w-full sm:w-60 md:hidden">
+                    <input type="text" id="catalog-search" placeholder="Search by brand or model..." 
+                           class="w-full bg-slate-900 border border-slate-800 rounded-xl py-2.5 pl-10 pr-4 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all duration-300">
+                    <i class="bi bi-search absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm"></i>
+                </div>
+
+                <div class="flex bg-slate-900 border border-slate-855 p-1 rounded-xl w-full sm:w-auto justify-between">
+                    <button class="filter-btn px-4 py-2 text-xs font-bold rounded-lg transition-all duration-200 active bg-brand-accent text-brand-base" data-filter="all">
+                        All Laptops
+                    </button>
+                    <button class="filter-btn px-4 py-2 text-xs font-medium text-slate-400 rounded-lg transition-all duration-200 hover:text-slate-200" data-filter="new">
+                        New
+                    </button>
+                    <button class="filter-btn px-4 py-2 text-xs font-medium text-slate-400 rounded-lg transition-all duration-200 hover:text-slate-200" data-filter="refurbished">
+                        Refurbished
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+        <div id="no-results" class="hidden text-center py-20">
+            <div class="w-16 h-16 bg-slate-900 border border-slate-850 rounded-2xl flex items-center justify-center mx-auto mb-4 text-slate-500">
+                <i class="bi bi-search text-2xl"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-1">No laptops found</h3>
+            <p class="text-slate-500 text-sm max-w-sm mx-auto">We couldn't find any laptops matching your current search terms or filters. Try adjusting them.</p>
+        </div>
+    </main>
+
+    <section id="contact" class="bg-slate-955 border-t border-slate-900 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-lg bg-brand-accent flex items-center justify-center">
+                            <i class="bi bi-laptop text-brand-base text-base font-bold"></i>
+                        </div>
+                        <span class="text-lg font-extrabold text-white">LaptopLab Morocco</span>
+                    </div>
+
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Morocco's premium laptop outlet. We supply high-end laptops directly to developers, gamers, and companies. Connect with us on WhatsApp to negotiate bulk orders or request customized builds.
+                    </p>
+
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-brand-accent shrink-0">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+                            <div>
+                                <span class="block text-xs font-semibold text-slate-500 uppercase">Store Address</span>
+                                <span class="text-sm font-medium text-slate-300">Morocco</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-brand-accent shrink-0">
+                                <i class="bi bi-clock"></i>
+                            </div>
+                            <div>
+                                <span class="block text-xs font-semibold text-slate-500 uppercase">Business Hours</span>
+                                <span class="text-sm font-medium text-slate-300">Mon - Sat: 09:00 AM - 07:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <div class="glass-panel p-8 rounded-3xl border border-slate-900/50">
+                        <h3 class="text-xl font-bold text-white mb-2">Request Technical Advice</h3>
+                        <p class="text-slate-400 text-xs mb-6">Need help selecting specs? Fill in your parameters, and we will contact you via WhatsApp.</p>
+                        
+                        <form id="advice-form" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Full Name</label>
+                                    <input type="text" required placeholder="Mohamed" class="w-full bg-slate-950 border border-slate-850 rounded-xl py-3 px-4 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all duration-200">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">WhatsApp Number</label>
+                                    <input type="tel" required placeholder="+212 6..." class="w-full bg-slate-950 border border-slate-855 rounded-xl py-3 px-4 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all duration-200">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">Desired Specifications / Usage</label>
+                                <textarea rows="3" required placeholder="E.g., Gaming at 1440p, machine learning, or software development budget 15000 MAD..." class="w-full bg-slate-950 border border-slate-850 rounded-xl py-3 px-4 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all duration-200"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-gradient-to-r from-brand-accent to-emerald-600 hover:from-emerald-450 hover:to-emerald-500 text-brand-base font-extrabold text-sm py-3.5 px-6 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/10 hover:shadow-emerald-500/20 transition-all duration-300">
+                                <i class="bi bi-send-fill"></i> Submit Query
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-slate-955">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
+            <p>&copy; 2026 LaptopLab. Engineered with premium precision. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const WHATSAPP_PHONE = '212620130548';
+
+        const laptops = [
+            {
+                id: 1,
+                brand: "ASUS",
+                model: "ROG Zephyrus G14",
+                cpu: "AMD Ryzen 9 8945HS",
+                ram: "32GB DDR5",
+                storage: "1TB NVMe SSD",
+                gpu: "RTX 4070 8GB GDDR6",
+                battery: "8-Hour Battery",
+                condition: "New",
+                price: "19,500",
+                image: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 2,
+                brand: "Apple",
+                model: "MacBook Pro 16\" M3 Max",
+                cpu: "Apple M3 Max 16-Core",
+                ram: "36GB Unified",
+                storage: "1TB Superfast SSD",
+                gpu: "40-Core Apple GPU",
+                battery: "22-Hour Battery",
+                condition: "New",
+                price: "34,900",
+                image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 3,
+                brand: "Lenovo",
+                model: "Legion 5 Pro",
+                cpu: "Intel Core i7-14700HX",
+                ram: "16GB DDR5 Dual Channel",
+                storage: "1TB NVMe SSD PCIe 4.0",
+                gpu: "RTX 4060 8GB GDDR6",
+                battery: "6-Hour Battery",
+                condition: "Refurbished",
+                price: "12,800",
+                image: "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 4,
+                brand: "Dell",
+                model: "XPS 15 9530",
+                cpu: "Intel Core i9-13900H",
+                ram: "32GB DDR5",
+                storage: "1TB SSD NVMe",
+                gpu: "RTX 4050 6GB GDDR6",
+                battery: "10-Hour Battery",
+                condition: "Refurbished",
+                price: "16,500",
+                image: "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 5,
+                brand: "Razer",
+                model: "Blade 16 Gaming",
+                cpu: "Intel Core i9-14900HX",
+                ram: "32GB DDR5 5600MHz",
+                storage: "2TB NVMe PCIe 4.0 SSD",
+                gpu: "RTX 4080 12GB GDDR6",
+                battery: "5-Hour Battery",
+                condition: "New",
+                price: "31,000",
+                image: "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 6,
+                brand: "HP",
+                model: "Victus 16",
+                cpu: "AMD Ryzen 7 7840HS",
+                ram: "16GB DDR5",
+                storage: "512GB NVMe SSD",
+                gpu: "RTX 4050 6GB GDDR6",
+                battery: "7-Hour Battery",
+                condition: "Refurbished",
+                price: "9,200",
+                image: "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 7,
+                brand: "Acer",
+                model: "Predator Helios Neo 16",
+                cpu: "Intel Core i7-13700HX",
+                ram: "16GB DDR5 4800MHz",
+                storage: "1TB SSD NVMe",
+                gpu: "RTX 4060 8GB GDDR6",
+                battery: "6-Hour Battery",
+                condition: "New",
+                price: "13,900",
+                image: "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 8,
+                brand: "ASUS",
+                model: "Zenbook Duo OLED",
+                cpu: "Intel Core Ultra 9 185H",
+                ram: "32GB LPDDR5X",
+                storage: "2TB NVMe PCIe 4.0 SSD",
+                gpu: "Intel Arc Graphics",
+                battery: "13-Hour Battery",
+                condition: "New",
+                price: "22,500",
+                image: "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80"
+            }
+        ];
+
+        let currentFilter = 'all';
+        let searchQuery = '';
+
+        const productGrid = document.getElementById('product-grid');
+        const noResults = document.getElementById('no-results');
+        const navbarSearch = document.getElementById('navbar-search');
+        const catalogSearch = document.getElementById('catalog-search');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const adviceForm = document.getElementById('advice-form');
+
+        function renderLaptops() {
+            const filteredLaptops = laptops.filter(laptop => {
+                const matchesCondition = currentFilter === 'all' || laptop.condition.toLowerCase() === currentFilter;
+                
+                const searchLower = searchQuery.toLowerCase();
+                const matchesSearch = laptop.brand.toLowerCase().includes(searchLower) || 
+                                      laptop.model.toLowerCase().includes(searchLower) || 
+                                      laptop.cpu.toLowerCase().includes(searchLower) ||
+                                      laptop.gpu.toLowerCase().includes(searchLower);
+                
+                return matchesCondition && matchesSearch;
+            });
+
+            if (filteredLaptops.length === 0) {
+                productGrid.innerHTML = '';
+                noResults.classList.remove('hidden');
+                return;
+            } else {
+                noResults.classList.add('hidden');
+            }
+
+            productGrid.innerHTML = filteredLaptops.map(laptop => {
+                const conditionBadgeClass = laptop.condition === 'New' 
+                    ? 'bg-emerald-500/10 border-emerald-500/25 text-emerald-400' 
+                    : 'bg-amber-500/10 border-amber-500/25 text-amber-400';
+                
+                return `
+                    <div class="group bg-slate-900 border border-slate-850 hover:border-slate-800 rounded-3xl p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-emerald-950/10">
+                        <div class="relative w-full aspect-[4/3] bg-slate-950/80 rounded-2xl p-4 mb-4 flex items-center justify-center overflow-hidden border border-slate-900">
+                            <span class="absolute top-3 left-3 text-[10px] font-bold px-2.5 py-1 rounded-md border ${conditionBadgeClass}">
+                                ${laptop.condition.toUpperCase()}
+                            </span>
+                            <img src="${laptop.image}" alt="${laptop.brand} ${laptop.model}" 
+                                 class="w-4/5 h-4/5 object-contain group-hover:scale-105 transition-transform duration-300">
+                        </div>
+
+                        <div class="space-y-4">
+                            <div>
+                                <span class="text-[10px] font-semibold text-slate-500 tracking-wider uppercase block">${laptop.brand}</span>
+                                <h3 class="text-base font-extrabold text-white line-clamp-1 group-hover:text-brand-accent transition-colors duration-200">${laptop.model}</h3>
+                            </div>
+
+                            <div class="space-y-2 border-t border-slate-950 pt-3">
+                                <div class="flex items-center gap-2.5 text-xs text-slate-400">
+                                    <i class="bi bi-cpu text-brand-accent/80 w-4"></i>
+                                    <span class="truncate">${laptop.cpu}</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 text-xs text-slate-400">
+                                    <i class="bi bi-memory text-brand-accent/80 w-4"></i>
+                                    <span class="truncate">${laptop.ram}</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 text-xs text-slate-400">
+                                    <i class="bi bi-hdd text-brand-accent/80 w-4"></i>
+                                    <span class="truncate">${laptop.storage}</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 text-xs text-slate-400">
+                                    <i class="bi bi-gpu-card text-brand-accent/80 w-4"></i>
+                                    <span class="truncate">${laptop.gpu}</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 text-xs text-slate-400">
+                                    <i class="bi bi-battery-charging text-brand-accent/80 w-4"></i>
+                                    <span>${laptop.battery}</span>
+                                </div>
+                            </div>
+
+                            <div class="border-t border-slate-955 pt-4 flex flex-col gap-3">
+                                <div class="flex justify-between items-baseline">
+                                    <span class="text-xs font-semibold text-slate-500">Price</span>
+                                    <span class="text-lg font-black text-white">${laptop.price} <span class="text-xs text-brand-accent font-extrabold">MAD</span></span>
+                                </div>
+
+                                <button onclick="orderViaWhatsApp(${laptop.id})" 
+                                        class="w-full bg-[#10b981] hover:bg-[#059669] text-brand-base font-extrabold text-xs py-3.5 rounded-2xl flex items-center justify-center gap-2 transition-all duration-300 shadow-lg shadow-emerald-500/5 hover:shadow-emerald-500/15">
+                                    <i class="bi bi-whatsapp text-sm"></i> Order via WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        window.orderViaWhatsApp = function(id) {
+            const laptop = laptops.find(l => l.id === id);
+            if (!laptop) return;
+
+            const brandModel = `${laptop.brand} ${laptop.model}`;
+            const specsStr = `${laptop.ram}/${laptop.storage}/${laptop.gpu}`;
+            const message = `Hello, I want to order this laptop: ${brandModel} - Specs: ${specsStr} - Price: ${laptop.price} MAD. Please confirm my order.`;
+            
+            const encodedText = encodeURIComponent(message);
+            const waUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodedText}`;
+            window.open(waUrl, '_blank');
+        };
+
+        navbarSearch.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            catalogSearch.value = searchQuery;
+            renderLaptops();
+        });
+
+        catalogSearch.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            navbarSearch.value = searchQuery;
+            renderLaptops();
+        });
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-brand-accent', 'text-brand-base', 'active');
+                    b.classList.add('text-slate-400');
+                });
+                
+                e.target.classList.add('bg-brand-accent', 'text-brand-base', 'active');
+                e.target.classList.remove('text-slate-400');
+
+                currentFilter = e.target.getAttribute('data-filter');
+                renderLaptops();
+            });
+        });
+
+        adviceForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const submitBtn = adviceForm.querySelector('button[type="submit"]');
+            const origContent = submitBtn.innerHTML;
+
+            submitBtn.innerHTML = `<span class="spinner-border spinner-border-sm animate-spin mr-2 border-2 border-t-transparent border-slate-900 rounded-full w-4 h-4 inline-block"></span> Submitting Query...`;
+            submitBtn.disabled = true;
+
+            setTimeout(() => {
+                submitBtn.innerHTML = `Query Submitted! Connecting on WhatsApp... <i class="bi bi-check-all ml-1 text-sm"></i>`;
+                submitBtn.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
+                submitBtn.style.color = '#ffffff';
+
+                setTimeout(() => {
+                    const name = adviceForm.querySelector('input[type="text"]').value;
+                    const phone = adviceForm.querySelector('input[type="tel"]').value;
+                    const query = adviceForm.querySelector('textarea').value;
+
+                    const adviceMsg = `Hello LaptopLab, my name is ${name}. I need tech advice for choosing a laptop. Usage/Specs: ${query}. WhatsApp number: ${phone}.`;
+                    window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(adviceMsg)}`, '_blank');
+
+                    adviceForm.reset();
+                    submitBtn.innerHTML = origContent;
+                    submitBtn.style.background = '';
+                    submitBtn.style.color = '';
+                    submitBtn.disabled = false;
+                }, 1000);
+            }, 1550);
+        });
+
+        renderLaptops();
+    </script>
+</body>
+</html>
